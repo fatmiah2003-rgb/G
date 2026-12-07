@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>القياس القبلي – التربية الفنية – الصف الثالث</title>
+<style>
+:root{--bg:#f4f8fb;--card:#fff;--ink:#17323f;--mut:#5b7584;--pri:#1f5673;--pri2:#e6f0f5;--onpri:#fff;--bd:#cfdde6;--okbg:#e5f4e4;--ok:#2e7d32;--midbg:#fff1cc;--mid:#8a6100;--nobg:#fbe3e0;--no:#b3261e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c24;--card:#16282f;--ink:#e6f0f5;--mut:#9fb6c3;--pri:#7cc0e0;--pri2:#1d3844;--onpri:#0f1c24;--bd:#2c4552;--okbg:#1d3a22;--ok:#8ad98f;--midbg:#3d3213;--mid:#f0c75e;--nobg:#42201d;--no:#f2a29c}}
+:root[data-theme="dark"]{--bg:#0f1c24;--card:#16282f;--ink:#e6f0f5;--mut:#9fb6c3;--pri:#7cc0e0;--pri2:#1d3844;--onpri:#0f1c24;--bd:#2c4552;--okbg:#1d3a22;--ok:#8ad98f;--midbg:#3d3213;--mid:#f0c75e;--nobg:#42201d;--no:#f2a29c}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.8;font-size:18px}
+.wrap{max-width:620px;margin:0 auto;padding:16px}
+h1{font-size:1.3rem;margin:8px 0 4px;color:var(--pri)}
+.sub{color:var(--mut);margin:0 0 14px;font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px;margin-bottom:12px}
+button{font:inherit;cursor:pointer;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--ink);padding:10px 14px;min-height:48px}
+button.pri{background:var(--pri);color:var(--onpri);border-color:var(--pri);font-weight:700}
+button:disabled{opacity:.45;cursor:default}
+.opt{display:block;width:100%;text-align:right;margin-top:10px}
+.opt.sel{background:var(--pri2);border-color:var(--pri);font-weight:700}
+input[type=text]{font:inherit;width:100%;padding:10px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--ink);min-height:48px;margin-top:6px}
+textarea{font:inherit;font-size:.9rem;width:100%;height:150px;padding:10px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--ink)}
+.bar{height:10px;background:var(--pri2);border-radius:8px;overflow:hidden;margin-bottom:12px}
+.bar i{display:block;height:100%;background:var(--pri);transition:width .25s}
+.tag{display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:20px;background:var(--pri2);color:var(--pri);margin-bottom:6px}
+.q{font-size:1.15rem;font-weight:700;margin:4px 0 6px}
+.big{font-size:1.6rem;letter-spacing:5px;text-align:center;margin:8px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.row>*{flex:1}
+.res{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--bd)}
+.res:last-child{border:0}
+.pill{padding:2px 12px;border-radius:20px;font-weight:700;font-size:.8rem;white-space:nowrap}
+.c0{background:var(--nobg);color:var(--no)}.c1{background:var(--midbg);color:var(--mid)}.c2{background:var(--okbg);color:var(--ok)}
+.note{font-size:.8rem;color:var(--mut)}
+.say{min-height:40px;padding:4px 12px;font-size:.85rem;float:left}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+var G="الثالث",TEACHER="المعلمة فاطمه الشهراني";
+var S=[{"s": "الرسم – «عناصر التصميم»", "k": "الرسم", "q": [{"t": "mc", "q": "أي جملة نقد صحيحة للوحة فنية؟", "o": ["أعجبني تناسق ألوانها وترتيب عناصرها", "أعجبني ثمنها", "لا تعجبني لأن إطارها ثقيل"], "a": [0]}, {"t": "multi", "q": "اختاري عنصرين من عناصر التصميم يُحكم بهما على اللوحة:", "o": ["تناسق الألوان", "حجم الإطار", "ترتيب العناصر (التكوين)", "ثمن اللوحة"], "a": [0, 2]}]}, {"s": "النسيج – «النسيج البسيط الملون»", "k": "النسيج", "q": [{"t": "mc", "q": "أي العملين النسيجيين أجمل؟  (أ) خيوط منتظمة وألوان متناسقة   (ب) خيوط متباعدة وألوان متنافرة", "o": ["العمل (أ) لأنه منتظم ومتناسق", "العمل (ب) لأنه متباعد"], "a": [0]}, {"t": "mc", "q": "من القيم الجمالية في النسيج:", "o": ["التكرار والانتظام", "ترك فراغات كبيرة غير مقصودة", "اختلاط الألوان بلا تناسق"], "a": [0]}]}, {"s": "الزخرفة – «الزخارف الشعبية السعودية»", "k": "الزخرفة", "q": [{"t": "multi", "q": "اختاري الأمرين اللذين يجعلان العمل الزخرفي متقنًا:", "o": ["الدقة", "الانتظام", "السرعة في الإنجاز", "التلوين خارج الحدود"], "a": [0, 1]}, {"t": "mc", "q": "أي شريط زخرفي مرسوم بدقة وانتظام؟  (أ) ▲ ▲ ▲ ▲ ▲ ▲    (ب) ▲ ▲▲ ▲ ▲▲ ▲", "o": ["الشريط (أ)", "الشريط (ب)"], "a": [0]}]}];
+var app=document.getElementById("app"),st={};
+function cls(n){return n==2?["متقنة","c2"]:n==1?["قريبة من الإتقان","c1"]:["تحتاج دعمًا","c0"]}
+function el(h){app.innerHTML=h}
+function home(){
+ el('<h1>القياس القبلي – التربية الفنية</h1><p class="sub">الصف '+G+' – '+TEACHER+'</p><div class="card"><p style="margin:0 0 6px">أهلًا بك! اكتبي اسمك ثم أجيبي عن الأسئلة. اضغطي 🔊 إن أردتِ سماع السؤال.</p><label for="nm">اسمك</label><input type="text" id="nm" autocomplete="off" maxlength="60"><div class="row"><button class="pri" id="go">ابدئي</button></div></div>');
+ document.getElementById("go").onclick=function(){
+  var n=document.getElementById("nm").value.trim();
+  if(!n){document.getElementById("nm").focus();return}
+  var qs=[];S.forEach(function(s,i){s.q.forEach(function(q){qs.push({s:i,q:q})})});
+  st={n:n,qs:qs,i:0,ans:[]};show();
+ };
+}
+function say(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="ar-SA";speechSynthesis.speak(u)}catch(e){}}
+function show(){
+ var x=st.qs[st.i],q=x.q,sel=[],h='';
+ h+='<div class="bar"><i style="width:'+(st.i/st.qs.length*100)+'%"></i></div><div class="card"><span class="tag">سؤال '+(st.i+1)+' من '+st.qs.length+'</span><button class="say" id="sp" aria-label="استمعي">🔊</button>';
+ h+='<div class="q" id="qt"></div>';
+ if(q.big)h+='<div class="big" id="bg"></div>';
+ h+='<div id="os"></div>';
+ if(q.t=="multi")h+='<p class="note">يمكنك اختيار أكثر من إجابة.</p>';
+ h+='<div class="row"><button class="pri" id="ok" disabled>التالي</button></div></div>';
+ el(h);
+ document.getElementById("qt").textContent=q.q;
+ if(q.big)document.getElementById("bg").textContent=q.big;
+ var os=document.getElementById("os"),bs=[];
+ q.o.forEach(function(o,k){var b=document.createElement("button");b.className="opt";b.textContent=o;b.onclick=function(){
+  if(q.t=="mc"){sel=[k];bs.forEach(function(z){z.classList.remove("sel")});b.classList.add("sel")}
+  else{var p=sel.indexOf(k);p<0?sel.push(k):sel.splice(p,1);b.classList.toggle("sel")}
+  document.getElementById("ok").disabled=!sel.length};os.appendChild(b);bs.push(b)});
+ document.getElementById("sp").onclick=function(){say(q.q+" "+q.o.join("، "))};
+ document.getElementById("ok").onclick=function(){
+  var good=sel.length==q.a.length&&q.a.every(function(a){return sel.indexOf(a)>=0});
+  st.ans.push(good?1:0);st.i++;st.i<st.qs.length?show():finish();
+ };
+}
+function finish(){
+ var sc=S.map(function(s,i){return st.ans[i*2]+st.ans[i*2+1]});
+ var tot=sc.reduce(function(a,b){return a+b},0);
+ var msg="القياس القبلي – التربية الفنية – الصف "+G+"\nالاسم: "+st.n+"\n";
+ S.forEach(function(s,i){msg+="المهارة "+(i+1)+" ("+s.k+"): "+sc[i]+"/2 – "+cls(sc[i])[0].replace("متقنة","متقن").replace("قريبة","قريب").replace("تحتاج","يحتاج")+"\n"});
+ msg+="المجموع: "+tot+"/6";
+ var h='<h1>أحسنتِ يا '+'<span id="nm2"></span>!</h1><p class="sub">أنهيتِ القياس القبلي. هذه نتيجتك:</p><div class="card">';
+ S.forEach(function(s,i){var c=cls(sc[i]);h+='<div class="res"><div id="sk'+i+'"></div><span class="pill '+c[1]+'">'+sc[i]+'/2 – '+c[0]+'</span></div>'});
+ h+='</div><div class="card"><p style="margin:0 0 6px"><b>أرسلي نتيجتك للمعلمة</b></p><textarea id="ta" readonly></textarea><div class="row"><button class="pri" id="sh">إرسال / نسخ النتيجة</button></div><p class="note" id="stt">اضغطي الزر ثم أرسلي الرسالة للمعلمة (واتساب أو أي وسيلة تحددها).</p></div>';
+ el(h);
+ document.getElementById("nm2").textContent=st.n;
+ S.forEach(function(s,i){document.getElementById("sk"+i).textContent=s.s});
+ document.getElementById("ta").value=msg;
+ document.getElementById("sh").onclick=function(){
+  var s=document.getElementById("stt");
+  try{if(navigator.share){navigator.share({text:msg}).catch(function(){});return}}catch(e){}
+  try{navigator.clipboard.writeText(msg).then(function(){s.textContent="تم نسخ النتيجة. الصقيها في رسالة للمعلمة."},function(){s.textContent="انسخي النص من الأعلى يدويًا."})}catch(e){s.textContent="انسخي النص من الأعلى يدويًا."}
+ };
+}
+home();
+</script>
+</body>
+</html>
